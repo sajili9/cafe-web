@@ -1,0 +1,533 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#1b120d;
+  color:#fff;
+}
+
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:rgba(0,0,0,0.5);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+.logo{
+  color:#ffb26b;
+  font-size:28px;
+}
+
+.navbar ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+.navbar a{
+  color:#fff;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.navbar a:hover{
+  color:#ffb26b;
+}
+
+.hero{
+  height:100vh;
+  background:url('images/banner.jpeg') center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  position:relative;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+}
+
+.hero h1{
+  font-size:4rem;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:1.3rem;
+  margin-bottom:30px;
+}
+
+.hero-buttons{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:14px 28px;
+  background:#ff8c42;
+  color:#fff;
+  border-radius:40px;
+  text-decoration:none;
+  transition:0.3s;
+  font-weight:600;
+}
+
+.btn:hover{
+  background:#fff;
+  color:#000;
+  transform:translateY(-3px);
+}
+
+.btn2{
+  background:transparent;
+  border:2px solid #fff;
+}
+
+.about,
+.menu,
+.gallery,
+.reviews,
+.reservation,
+.contact,
+.map-section{
+  padding:100px 8%;
+}
+
+.about{
+  text-align:center;
+}
+
+.glass-card{
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  border-radius:25px;
+  padding:30px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.menu h2,
+.gallery h2,
+.reviews h2,
+.contact h2,
+.reservation h2,
+.map-section h2{
+  text-align:center;
+  margin-bottom:50px;
+  font-size:2.5rem;
+  color:#ffb26b;
+}
+
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.food-card{
+  background:#2b1c15;
+  border-radius:20px;
+  overflow:hidden;
+  transition:0.4s;
+  box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+.food-card:hover{
+  transform:translateY(-10px) scale(1.02);
+}
+
+.food-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.food-card h3{
+  padding:15px 20px 5px;
+}
+
+.food-card p{
+  padding:0 20px 20px;
+  color:#ffb26b;
+}
+
+.gallery-grid{
+  columns:3 250px;
+  gap:15px;
+}
+
+.gallery-grid img{
+  width:100%;
+  margin-bottom:15px;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.gallery-grid img:hover{
+  transform:scale(1.03);
+}
+
+.review-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.review-card{
+  transition:0.3s;
+}
+
+.review-card:hover{
+  transform:translateY(-5px);
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  max-width:600px;
+  margin:auto;
+}
+
+input,
+textarea{
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  outline:none;
+}
+
+textarea{
+  height:120px;
+}
+
+button{
+  padding:15px;
+  background:#ff8c42;
+  color:#fff;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  font-size:16px;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ffb26b;
+}
+
+iframe{
+  width:100%;
+  height:350px;
+  border:none;
+  border-radius:20px;
+}
+
+footer{
+  background:#120b08;
+  text-align:center;
+  padding:30px;
+  line-height:2;
+}
+
+.whatsapp-btn{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25D366;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:28px;
+  color:#fff;
+  text-decoration:none;
+  box-shadow:0 5px 20px rgba(0,0,0,0.4);
+  z-index:999;
+}
+
+.whatsapp-btn:hover{
+  transform:scale(1.1);
+}
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .navbar ul{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .hero h1{
+    font-size:2.5rem;
+  }
+
+  .hero p{
+    font-size:1rem;
+  }
+
+  .menu h2,
+  .gallery h2,
+  .reviews h2,
+  .contact h2,
+  .reservation h2,
+  .map-section h2{
+    font-size:2rem;
+  }
+}
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 768px){
+
+  body{
+    overflow-x:hidden;
+  }
+
+  .navbar{
+    flex-direction:column;
+    padding:15px 5%;
+  }
+
+  .logo{
+    font-size:22px;
+    margin-bottom:10px;
+  }
+
+  .navbar ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+  }
+
+  .navbar a{
+    font-size:14px;
+  }
+
+  .hero{
+    height:90vh;
+    padding:20px;
+  }
+
+  .hero h1{
+    font-size:2.3rem;
+    line-height:1.2;
+  }
+
+  .hero p{
+    font-size:1rem;
+    padding:0 10px;
+  }
+
+  .hero-buttons{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .btn{
+    width:80%;
+    text-align:center;
+  }
+
+  .about,
+  .menu,
+  .gallery,
+  .reviews,
+  .reservation,
+  .contact,
+  .map-section{
+    padding:70px 5%;
+  }
+
+  .menu h2,
+  .gallery h2,
+  .reviews h2,
+  .contact h2,
+  .reservation h2,
+  .map-section h2{
+    font-size:1.8rem;
+  }
+
+  .menu-grid,
+  .review-container{
+    grid-template-columns:1fr;
+  }
+
+  .food-card img{
+    height:200px;
+  }
+
+  .gallery-grid{
+    columns:1;
+  }
+
+  form{
+    width:100%;
+  }
+
+  input,
+  textarea,
+  button{
+    width:100%;
+    font-size:15px;
+  }
+
+  iframe{
+    height:250px;
+  }
+
+  footer{
+    font-size:14px;
+    padding:20px;
+  }
+
+  .whatsapp-btn{
+    width:55px;
+    height:55px;
+    font-size:24px;
+    right:15px;
+    bottom:15px;
+  }
+
+}
+.reservation-box{
+  text-align:center;
+  max-width:500px;
+  margin:auto;
+}
+
+.reservation-box p{
+  margin-bottom:25px;
+  font-size:18px;
+}
+
+.reserve-btn{
+  display:inline-block;
+  padding:15px 30px;
+  background:#25D366;
+  color:white;
+  text-decoration:none;
+  border-radius:40px;
+  font-size:18px;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.reserve-btn:hover{
+  transform:scale(1.05);
+  background:#1ebe5d;
+}
+.contact-container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+  margin-top:40px;
+}
+
+.contact-info,
+.contact-form{
+  padding:40px;
+}
+
+.contact-info h3{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#ffb26b;
+}
+
+.contact-info p{
+  margin-bottom:15px;
+  font-size:16px;
+  line-height:1.8;
+}
+
+.insta-btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:#E1306C;
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  transition:0.3s;
+}
+
+.insta-btn:hover{
+  transform:scale(1.05);
+}
+
+.contact-form form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:rgba(255,255,255,0.1);
+  color:white;
+  outline:none;
+}
+
+.contact-form textarea{
+  height:150px;
+  resize:none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+  color:#ddd;
+}
+
+.contact-form button{
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:#25D366;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.contact-form button:hover{
+  transform:translateY(-3px);
+  background:#1ebe5d;
+}
+
+@media(max-width:768px){
+
+  .contact-container{
+    grid-template-columns:1fr;
+  }
+
+}
